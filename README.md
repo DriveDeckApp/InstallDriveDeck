@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/in-car.jpg" width="420" alt="DriveDeck running on an iPhone mounted in a car dashboard">
+<img src="docs/images/demo.gif" width="340" alt="Starting DriveDeck, the CarPlay home screen appearing, and Maps navigating">
 
 # Install DriveDeck
 
@@ -42,18 +42,11 @@ This guide takes about **15 minutes** end to end.
 
 ---
 
-## See it running
+## What it looks like
 
 <div align="center">
-<img src="docs/images/demo.gif" width="300" alt="Starting DriveDeck, the CarPlay home screen appearing, and Maps navigating">
+<img src="docs/images/in-car.jpg" width="420" alt="DriveDeck running on an iPhone mounted in a car dashboard">
 </div>
-
-Pressing Start Receiver, the CarPlay home screen coming up with DriveDeck's own icon on it, then
-Maps navigating — all on one device.
-
----
-
-## What it looks like
 
 | Home screen | Settings |
 |---|---|
