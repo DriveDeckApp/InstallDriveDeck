@@ -42,6 +42,17 @@ This guide takes about **15 minutes** end to end.
 
 ---
 
+## See it running
+
+<div align="center">
+<img src="docs/images/demo.gif" width="300" alt="Starting DriveDeck, the CarPlay home screen appearing, and Maps navigating">
+</div>
+
+Pressing Start Receiver, the CarPlay home screen coming up with DriveDeck's own icon on it, then
+Maps navigating — all on one device.
+
+---
+
 ## What it looks like
 
 | Home screen | Settings |
