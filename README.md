@@ -6,7 +6,7 @@
 
 **Turn a spare iPhone or iPad into a CarPlay-style display for your car.**
 
-[![Buy DriveDeck](https://img.shields.io/badge/Buy_DriveDeck-$10_lifetime-C8F75A?style=for-the-badge&logoColor=black)](https://drivedeck-carplay.com/#access)
+[![Download DriveDeck](https://img.shields.io/badge/Download-Free-C8F75A?style=for-the-badge&logoColor=black)](https://drivedeck-carplay.com/#access)
 [![Flash ESP32](https://img.shields.io/badge/ESP32-Flash_in_Browser-111111?style=for-the-badge)](https://drivedeck-carplay.com/#flash)
 [![Apple Shortcut](https://img.shields.io/badge/Shortcut-Auto--launch_CarPlay-8A4BDB?style=for-the-badge&logo=apple&logoColor=white)](https://www.icloud.com/shortcuts/4504142b922743418f209635884d88bb)
 [![Reddit](https://img.shields.io/badge/r%2FDriveDeck-Community-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/DriveDeck/)
@@ -30,13 +30,11 @@ between your two devices.
 Mount an old iPhone or iPad in your car and it becomes the display — streamed from the phone in your
 pocket, or from the very same device.
 
-> ### 🕙 Everyone gets 30 minutes free
+> ### 🆓 DriveDeck is free
 >
-> Download and install DriveDeck without paying anything. You get **30 minutes of CarPlay** to
-> prove it works on your own devices before you spend a penny. The clock only runs while CarPlay is
-> actually streaming, so nothing is wasted while you set things up.
->
-> No account, no card, no trial signup.
+> No licence, no trial, no account, no card. Download it, sideload it, and use it as much as you
+> like. If it turns out to be useful, there is a
+> [Buy Me a Coffee](https://buymeacoffee.com/drivedeck) link — entirely optional.
 
 This guide takes about **15 minutes** end to end.
 
@@ -66,7 +64,6 @@ This guide takes about **15 minutes** end to end.
 4. [Flash your ESP32](#4--flash-your-esp32)
 5. [Join the network](#5--join-the-network)
 6. [First run](#6--first-run)
-7. [Activate](#7--activate)
 8. [Troubleshooting](#troubleshooting)
 
 ---
@@ -112,17 +109,13 @@ Any ESP32, S2, S3 or C3 will do. No soldering.
 
 ---
 
-## 2 · Buy and download DriveDeck
+## 2 · Download DriveDeck
 
 ### → [drivedeck-carplay.com](https://drivedeck-carplay.com/#access)
 
-**$10 once. Lifetime access, including every future update.**
+**Free. No account, no payment, nothing to enter.**
 
-Pay by card, Apple Pay, Link, Klarna or Cash App. You land on a download page straight afterwards.
-
-> **Keep that download link.** It never expires and always serves the newest build, so it is how you
-> get updates later. It is also in your receipt email. The link is tied to your purchase — treat it
-> like a receipt rather than sharing it.
+> **Bookmark that link.** It always serves the newest build, so it is how you get updates later.
 
 ---
 
@@ -227,26 +220,6 @@ than a setting inside DriveDeck.
 
 ---
 
-## 7 · Activate
-
-You get **30 minutes of CarPlay free** to confirm everything works. After that the app asks you to
-activate.
-
-**Your activation code is the email address you paid with.** There is nothing else to keep track of.
-
-1. Open **Settings → Activate DriveDeck** in the app, or wait for the prompt.
-2. Enter the email you used at checkout.
-3. Press **Activate**.
-
-This needs an internet connection once. After that the app stays unlocked permanently, including
-through reinstalls and re-signing.
-
-> **One purchase activates one device.** Entering the same email on a second device is refused. You
-> can remove an activation in **Settings → Remove activation**, but note that this does not restore
-> the free trial.
-
----
-
 ## Troubleshooting
 
 <details>
@@ -293,23 +266,6 @@ resolution mid-session leaves it mismatched.
 Free Apple IDs sign apps for 7 days only. Re-run your sideloading tool to refresh it; AltStore can
 do this automatically over Wi-Fi, and a paid Apple Developer account extends it to a year.
 
-Your activation is not affected — it survives re-signing.
-</details>
-
-<details>
-<summary><strong>"This purchase is already activated on another device"</strong></summary>
-
-One purchase covers one device. If you have changed phones, or activated the wrong device,
-[open an issue](https://github.com/DriveDeckApp/InstallDriveDeck/issues/new) with the email you paid
-with and we will reset it.
-</details>
-
-<details>
-<summary><strong>Lost the download link</strong></summary>
-
-It is in the receipt email from your purchase. If you cannot find it,
-[open an issue](https://github.com/DriveDeckApp/InstallDriveDeck/issues/new) with the email address
-you paid with.
 </details>
 
 ---
@@ -332,8 +288,9 @@ instead so it does not get lost.
 | | |
 |---|---|
 | **Community** | [r/DriveDeck](https://www.reddit.com/r/DriveDeck/) |
+| **Support the project** | [Buy Me a Coffee](https://buymeacoffee.com/drivedeck) |
 | **Auto-launch Shortcut** | [Add it](https://www.icloud.com/shortcuts/4504142b922743418f209635884d88bb) |
-| **Buy / download** | [drivedeck-carplay.com](https://drivedeck-carplay.com/#access) |
+| **Download (free)** | [drivedeck-carplay.com](https://drivedeck-carplay.com/#access) |
 | **ESP32 web flasher** | [drivedeck-carplay.com/#flash](https://drivedeck-carplay.com/#flash) |
 | **Firmware source** | [drivedeck-esp32-ap](https://github.com/DriveDeckApp/drivedeck-esp32-ap) |
 | **Report an issue** | [Open an issue](https://github.com/DriveDeckApp/InstallDriveDeck/issues/new) |
