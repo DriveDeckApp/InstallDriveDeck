@@ -30,9 +30,9 @@ between your two devices.
 Mount an old iPhone or iPad in your car and it becomes the display — streamed from the phone in your
 pocket, or from the very same device.
 
-> ### 🕙 Everyone gets 10 minutes free
+> ### 🕙 Everyone gets 30 minutes free
 >
-> Download and install DriveDeck without paying anything. You get **10 minutes of CarPlay** to
+> Download and install DriveDeck without paying anything. You get **30 minutes of CarPlay** to
 > prove it works on your own devices before you spend a penny. The clock only runs while CarPlay is
 > actually streaming, so nothing is wasted while you set things up.
 >
@@ -229,7 +229,7 @@ than a setting inside DriveDeck.
 
 ## 7 · Activate
 
-You get **10 minutes of CarPlay free** to confirm everything works. After that the app asks you to
+You get **30 minutes of CarPlay free** to confirm everything works. After that the app asks you to
 activate.
 
 **Your activation code is the email address you paid with.** There is nothing else to keep track of.
